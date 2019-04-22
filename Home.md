@@ -37,6 +37,7 @@ In `mysql`, create a new user and a new database (both are named `zombilingo`)
  * `cp .env.example .env` Then, edit the `.env` file and update the values of update the following fields: `DB_DATABASE`, `DB_USERNAME`, `DB_PASSWORD`
  * `php artisan key:generate	`
  * `php artisan migrate --seed` Start filling the database
+ * `npm run production` Compile js and css
 
 ## Run the website locally
  * `redis-server &` start the Redis Queue server 
